@@ -6,7 +6,10 @@
 
 body {
   font-family: "Segoe UI", sans-serif;
-  background: #f4f7fc;
+  background-image: url("https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   min-height: 100vh;
 }
 
